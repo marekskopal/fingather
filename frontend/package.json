@@ -42,7 +42,7 @@
     "uuid": "^14.0.3"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "^2.9.8",
+    "@analogjs/vite-plugin-angular": "^3.2.0",
     "@angular-eslint/builder": "^22.8.0",
     "@angular-eslint/schematics": "^22.8.0",
     "@angular/build": "^22.3.2",
