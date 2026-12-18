@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.18.4] - 2026-12-18
+### Changed
+- The backend image runs on PHP 8.5.14 (FrankenPHP 1.14.2). Requires rebuilding the backend image.
+- Upgraded predis to 3. `contributte/redis` tracks its `dev-master` branch until a release supports predis 3.
+- Upgraded marekskopal/twelvedata to 2, @analogjs/vite-plugin-angular to 3 and stylelint to 18.
+- Upgraded Composer/pnpm dependencies and Docker images, including Angular 22.3.3, Guzzle 8.8, Symfony 8.2, Node 26.15.1, nginx 1.31.11, Redis 8.12.2 and RabbitMQ 4.4.2.
+### Fixed
+- The frontend lint script checks every SCSS file; it used to check only `src/styles/styles.scss`. The existing style violations are fixed.
+### Security
+- Upgraded dependencies with published security advisories: predis 3.8.1, Guzzle 8.8.1, Symfony Mailer and Mime 8.2.2, laminas-diactoros 3.10.2, league/csv 9.31.1 and phpseclib 4.0.4.
+
 ## [1.18.3] - 2026-11-19
 ### Changed
 - MariaDB runs on 12.3 (from 11.8). The `db` service sets `MARIADB_AUTO_UPGRADE`, so the existing data directory is upgraded on the first start; back up the database before deploying.
