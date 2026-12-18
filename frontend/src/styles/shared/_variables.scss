@@ -1,12 +1,12 @@
 @use 'sass:math';
 
-$color-black: #000000;
-$color-white: #ffffff;
+$color-black: #000;
+$color-white: #fff;
 $color-gray: #262626;
 $color-gray-light: #3d3d3d;
 $color-gray-lighter: #454545;
 $color-gray-7: #585858;
-$color-gray-8: #888888;
+$color-gray-8: #888;
 $color-gray-lightest: #b0b0b0;
 $color-gray-darker: #1f1f1f;
 $color-green: #4ade80;
@@ -17,9 +17,7 @@ $color-red: #f87171;
 $color-red-darker: #ef4444;
 $color-purple: #9e2af3;
 $color-purple-light: #dcb0ff;
-
 $font-family-sans-serif: 'Gaist', sans-serif;
-
 $spacing-xxs: 4px;
 $spacing-xs: 8px;
 $spacing-sm: 12px;
@@ -27,17 +25,14 @@ $spacing-md: 16px;
 $spacing-lg: 24px;
 $spacing-xl: 32px;
 $spacing-2xl: 48px;
-
 $border-radius: 4px;
 $border-radius-lg: 16px;
-
 $font-size: 1rem;
 $font-size-sm: 0.875rem;
 $font-size-xs: 0.75rem;
 $line-height: 1.5rem;
 $line-height-sm: 1.25rem;
 $line-height-xs: 1rem;
-
 $h1-font-size: 39px;
 $h2-font-size: 33px;
 $h3-font-size: 27px;
@@ -50,18 +45,15 @@ $h3-line-height: 32px;
 $h4-line-height: 28px;
 $h5-line-height: 24px;
 $h6-line-height: 20px;
-
 $navigation-width: 256px;
-
 $ticker-logo-wrapper-size: 56px;
 $ticker-logo-size: 48px;
 $ticker-logo-margin: 12px;
 $ticker-logo-wrapped-margin: math.div($ticker-logo-wrapper-size - $ticker-logo-size, 2);
-
 $table-cell-padding-y: 0.5rem;
 $table-cell-padding-x: 1rem;
 
-//bootstrap overrides
+// bootstrap overrides
 $primary: $color-purple;
 $primary-light: $color-purple-light;
 $danger: $color-red-darker;

@@ -2,6 +2,7 @@
     0% {
         background-position: -200px 0;
     }
+
     100% {
         background-position: calc(200px + 100%) 0;
     }
@@ -76,7 +77,7 @@
         min-width: 0;
     }
 
-    td.text-end {
+    .text-end {
         .skeleton-line {
             align-self: flex-end;
         }

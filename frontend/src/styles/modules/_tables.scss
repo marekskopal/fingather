@@ -4,13 +4,13 @@ table {
         vertical-align: middle;
     }
 
-    td.actions {
+    .actions {
         display: flex;
         justify-content: flex-end;
         gap: $spacing-xs;
     }
 
-    th.sortable {
+    .sortable {
         cursor: pointer;
         user-select: none;
 
@@ -36,6 +36,7 @@ table {
 
     > :not(caption) > * > th {
         padding: $spacing-md $spacing-md;
+
         @include h6;
     }
 
@@ -73,15 +74,15 @@ table {
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
+    }
 
-        &.text-end {
-            align-items: flex-end;
-        }
+    .text-end {
+        align-items: flex-end;
+    }
 
-        &.actions {
-            flex-direction: row;
-            align-items: center;
-            justify-content: flex-end;
-        }
+    .actions {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
     }
 }

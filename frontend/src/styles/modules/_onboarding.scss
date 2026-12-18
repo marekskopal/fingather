@@ -39,7 +39,7 @@
             letter-spacing: -0.03em;
         }
 
-        &:after {
+        &::after {
             content: '';
             display: block;
             width: 96px;

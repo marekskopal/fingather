@@ -10,12 +10,12 @@
     }
 
     .goal-progress-bar-track {
-            flex: 1;
-            height: 6px;
-            background-color: $color-gray-lighter;
-            border-radius: 3px;
-            overflow: hidden;
-        }
+        flex: 1;
+        height: 6px;
+        background-color: $color-gray-lighter;
+        border-radius: 3px;
+        overflow: hidden;
+    }
 
     .goal-progress-bar-fill {
         height: 100%;

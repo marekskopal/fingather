@@ -29,7 +29,7 @@
     cursor: pointer;
     transition: background-color 150ms ease, color 150ms ease;
 
-    & + .sampling-frequency-option {
+    + .sampling-frequency-option {
         border-left: 1px solid $color-gray-lighter;
     }
 

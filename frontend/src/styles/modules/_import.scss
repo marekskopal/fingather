@@ -120,8 +120,8 @@ fingather-import-prepare {
     .import-prepare-tickers {
         display: grid;
         grid-template-columns: minmax(100px, 1fr);
-        row-gap: $spacing-xs;
-        column-gap: $spacing-md;;
+        gap: $spacing-xs $spacing-md;
+        ;
         margin-bottom: 30px;
 
         .import-prepare-ticker {

@@ -64,13 +64,15 @@ $pagination-line-breakpoint: 1580px;
         border-top-left-radius: $border-radius;
         border-bottom-left-radius: $border-radius;
     }
+
     &.page-item-next .page-link {
         border-top-right-radius: $border-radius;
         border-bottom-right-radius: $border-radius;
     }
 
-    &:not(.page-item-previous):not(.page-item-next) {
+    &:not(.page-item-previous, .page-item-next) {
         display: none;
+
         @include media-breakpoint-up(md) {
             display: inline-block;
         }
@@ -80,6 +82,7 @@ $pagination-line-breakpoint: 1580px;
         color: $primary;
         vertical-align: middle;
     }
+
     span {
         vertical-align: middle;
     }

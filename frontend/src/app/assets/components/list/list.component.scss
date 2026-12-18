@@ -15,7 +15,7 @@
     .nav-tabs {
         margin-bottom: -2px;
 
-        &:after {
+        &::after {
             display: none;
         }
     }
@@ -28,7 +28,7 @@
     padding: 0 $spacing-md $spacing-sm;
     flex-shrink: 0;
 
-    @media (min-width: 1400px) {
+    @media (width >= 1400px) {
         flex-direction: row;
         align-items: center;
         gap: $spacing-lg;
@@ -55,7 +55,7 @@
         color: $color-white;
     }
 
-    &:after {
+    &::after {
         display: none;
     }
 }
@@ -66,7 +66,7 @@
     .form-check.form-switch {
         margin: 0;
 
-        & + .form-check.form-switch {
+        + .form-check.form-switch {
             margin-top: $spacing-xs;
         }
     }

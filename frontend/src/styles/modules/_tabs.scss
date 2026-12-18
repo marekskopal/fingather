@@ -1,11 +1,10 @@
 .nav-tabs {
     position: relative;
-    overflow-x: auto;
-    overflow-y: hidden;
+    overflow: auto hidden;
     flex-wrap: nowrap;
     border: 0;
 
-    &:after {
+    &::after {
         position: absolute;
         content: '';
         display: block;
@@ -16,7 +15,7 @@
         left: 0;
     }
 
-    .nav-link{
+    .nav-link {
         position: relative;
         display: flex;
         align-items: center;

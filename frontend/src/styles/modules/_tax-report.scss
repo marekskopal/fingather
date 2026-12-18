@@ -2,14 +2,16 @@
     .tax-report-total {
         display: grid;
         grid-template-columns: 1fr;
-        grid-gap: $spacing-lg;
+        gap: $spacing-lg;
 
         @include media-breakpoint-up(sm) {
             grid-template-columns: 1fr 1fr;
         }
+
         @include media-breakpoint-up(xl) {
             grid-template-columns: 1fr 1fr 1fr;
         }
+
         @include media-breakpoint-up(xxl) {
             grid-template-columns: 1fr 1fr 1fr 1fr;
         }

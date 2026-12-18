@@ -15,7 +15,7 @@
                 left: 0;
                 width: 0;
                 height: 100%;
-                background: linear-gradient(270deg, #9E2AF3 0%, rgba(158, 42, 243, 0) 100%);
+                background: linear-gradient(270deg, #9e2af3 0%, rgb(158 42 243 / 0%) 100%);
                 z-index: 1;
             }
 
@@ -75,12 +75,13 @@
     .asset-detail-value {
         display: grid;
         grid-template-columns: 1fr;
-        grid-gap: $spacing-lg;
+        gap: $spacing-lg;
         margin-bottom: $spacing-xl;
 
         @include media-breakpoint-up(md) {
             grid-template-columns: 1fr 1fr;
         }
+
         @include media-breakpoint-up(lg) {
             grid-template-columns: 1fr 1fr 1fr;
         }
@@ -89,7 +90,7 @@
     .asset-detail-about-dcf {
         display: grid;
         grid-template-columns: 1fr;
-        grid-gap: $spacing-lg;
+        gap: $spacing-lg;
         margin-bottom: $spacing-xl;
 
         @include media-breakpoint-up(lg) {
@@ -200,7 +201,8 @@
         fingather-ticker-fundamentals-fundamental-row {
             display: table-row;
 
-            td, th {
+            td,
+            th {
                 padding: $spacing-xs $spacing-md;
                 border-bottom: 1px solid $color-gray-lighter;
                 font-weight: 400;

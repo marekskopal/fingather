@@ -45,8 +45,7 @@ fingather-app {
 
 .header {
     display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
+    flex-flow: column wrap;
     justify-content: space-between;
     margin-bottom: $spacing-lg;
     gap: $spacing-lg;

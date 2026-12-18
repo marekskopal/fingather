@@ -39,7 +39,7 @@ fingather-help {
 
             &::before {
                 position: absolute;
-                content: "";
+                content: '';
                 border-color: transparent;
                 border-style: solid;
             }
@@ -51,7 +51,7 @@ fingather-help {
             &::before {
                 top: 0;
                 left: 3px;
-                border-width: $arrow-height calc($arrow-height * .5) 0;
+                border-width: $arrow-height calc($arrow-height * 0.5) 0;
                 border-top-color: $color-gray-lighter;
             }
         }
@@ -62,7 +62,7 @@ fingather-help {
             &::before {
                 bottom: 0;
                 left: 3px;
-                border-width: 0 calc($arrow-height * .5) $arrow-height;
+                border-width: 0 calc($arrow-height * 0.5) $arrow-height;
                 border-bottom-color: $color-gray-lighter;
             }
         }
@@ -75,7 +75,7 @@ fingather-help {
             &::before {
                 top: 3px;
                 left: 0;
-                border-width: calc($arrow-height* .5) 0 calc($arrow-height * .5) $arrow-height;
+                border-width: calc($arrow-height * 0.5) 0 calc($arrow-height * 0.5) $arrow-height;
                 border-left-color: $color-gray-lighter;
             }
         }
@@ -88,7 +88,7 @@ fingather-help {
             &::before {
                 top: 3px;
                 right: 0;
-                border-width: calc($arrow-height * .5) $arrow-height calc($arrow-height * .5) 0;
+                border-width: calc($arrow-height * 0.5) $arrow-height calc($arrow-height * 0.5) 0;
                 border-right-color: $color-gray-lighter;
             }
         }

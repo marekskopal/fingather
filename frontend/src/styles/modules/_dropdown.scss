@@ -13,12 +13,13 @@
 
     &::after {
         @include mat-icon('\e946');
+
         border: 0;
     }
 
     &.show {
         border: 1px solid $primary;
-        box-shadow: 0 0 0 3px #0284C71A;
+        box-shadow: 0 0 0 3px #0284c71a;
     }
 }
 
@@ -50,6 +51,7 @@
 
 .dropup .dropdown-toggle::after {
     @include mat-icon('\e946');
+
     border: 0;
     vertical-align: middle;
 }

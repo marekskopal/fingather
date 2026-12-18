@@ -8,7 +8,7 @@
     &:focus {
         color: $color-gray-lightest;
         border: 1px solid $primary;
-        box-shadow: 0 0 0 3px #0284C71A;
+        box-shadow: 0 0 0 3px #0284c71a;
     }
 
     &::placeholder {
@@ -26,12 +26,13 @@
     &:focus {
         color: $color-gray-lightest;
         border: 1px solid $primary;
-        box-shadow: 0 0 0 3px #0284C71A;
+        box-shadow: 0 0 0 3px #0284c71a;
     }
 
-    &:after {
+    &::after {
         position: absolute;
         right: 0;
+
         @include mat-icon('\ebcc');
     }
 }
@@ -39,8 +40,9 @@
 .date-input {
     position: relative;
 
-    &:after {
+    &::after {
         @include mat-icon('\ebcc');
+
         position: absolute;
         right: 0;
         top: 50%;
@@ -50,12 +52,12 @@
     }
 }
 
-input[type="date"],
-input[type="datetime-local"] {
+[type='date'],
+[type='datetime-local'] {
     &::-webkit-inner-spin-button,
     &::-webkit-calendar-picker-indicator {
         display: none;
-        -webkit-appearance: none;
+        appearance: none;
     }
 }
 
@@ -82,8 +84,7 @@ fingather-select,
 fingather-type-select,
 fingather-select-multi,
 fingather-color-picker,
-fingather-ticker-search-selector,
-{
+fingather-ticker-search-selector {
     display: block;
     width: 100%;
 
@@ -100,7 +101,7 @@ fingather-select-multi {
         justify-content: flex-start;
         gap: $spacing-xs;
 
-        &:after {
+        &::after {
             content: none;
         }
 
@@ -190,13 +191,16 @@ fingather-color-picker {
     border: 1px dashed $color-gray-lighter;
     border-radius: $border-radius-lg;
 
+    // Class names come from ngx-file-drop.
+    // stylelint-disable-next-line selector-class-pattern
     .ngx-file-drop__content {
         height: 160px !important;
     }
 
+    // stylelint-disable-next-line selector-class-pattern
     &.ngx-file-drop__drop-zone--over {
-        border: 1px dashed #A4E04F;
-        background-color: #A4E04F1A !important;
+        border: 1px dashed #a4e04f;
+        background-color: #a4e04f1a !important;
     }
 
     .file-drop-text-wrapper {
@@ -226,6 +230,7 @@ fingather-color-picker {
         .ticker-ticker {
             color: $color-white;
         }
+
         .ticker-name {
             font-size: 0.875rem;
             line-height: 20px;

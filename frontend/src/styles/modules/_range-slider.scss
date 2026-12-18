@@ -3,7 +3,6 @@ $range-slider-thumb-size: 16px;
 
 .range-slider {
     appearance: none;
-    -webkit-appearance: none;
     width: 100%;
     height: $range-slider-thumb-size;
     background: transparent;
@@ -18,6 +17,7 @@ $range-slider-thumb-size: 16px;
     &:focus-visible::-webkit-slider-thumb {
         box-shadow: 0 0 0 4px rgba($primary, 0.25);
     }
+
     &:focus-visible::-moz-range-thumb {
         box-shadow: 0 0 0 4px rgba($primary, 0.25);
     }
@@ -36,7 +36,6 @@ $range-slider-thumb-size: 16px;
 
     &::-webkit-slider-thumb {
         appearance: none;
-        -webkit-appearance: none;
         width: $range-slider-thumb-size;
         height: $range-slider-thumb-size;
         border-radius: 50%;
@@ -58,6 +57,7 @@ $range-slider-thumb-size: 16px;
     &:hover::-webkit-slider-thumb {
         background: $primary-light;
     }
+
     &:hover::-moz-range-thumb {
         background: $primary-light;
     }

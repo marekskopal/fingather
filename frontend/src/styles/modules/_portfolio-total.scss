@@ -6,7 +6,7 @@
 .skeleton {
     background: linear-gradient(90deg, $color-gray 25%, $color-gray-light 50%, $color-gray 75%);
     background-size: 200% 100%;
-    animation: skeleton-shimmer 2.0s infinite linear;
+    animation: skeleton-shimmer 2s infinite linear;
     border-radius: $border-radius;
 }
 
@@ -19,14 +19,16 @@
 .portfolio-total {
     display: grid;
     grid-template-columns: 1fr;
-    grid-gap: $spacing-lg;
+    gap: $spacing-lg;
 
     @include media-breakpoint-up(sm) {
         grid-template-columns: 1fr 1fr;
     }
+
     @include media-breakpoint-up(xl) {
         grid-template-columns: 1fr 1fr 1fr;
     }
+
     @include media-breakpoint-up(xxl) {
         grid-template-columns: 1fr 1fr 1fr 1fr;
     }
@@ -169,16 +171,15 @@
         align-self: start;
 
         @include media-breakpoint-up(sm) {
-            grid-row-start: 1;
-            grid-row-end: span 2;
+            grid-row: 1 / span 2;
         }
+
         @include media-breakpoint-up(xl) {
-            grid-row-start: 1;
-            grid-row-end: span 3;
+            grid-row: 1 / span 3;
         }
+
         @include media-breakpoint-up(xxl) {
-            grid-row-start: 1;
-            grid-row-end: span 2;
+            grid-row: 1 / span 2;
         }
 
         .card-body {
@@ -188,13 +189,10 @@
         .portfolio-value-chart {
             position: relative;
 
-            &:after {
+            &::after {
                 content: '';
                 position: absolute;
-                top: 0;
-                left: 0;
-                right: 0;
-                bottom: 0;
+                inset: 0;
                 background: linear-gradient(45deg, $background-color 0%, transparent 60%);
                 pointer-events: none;
                 z-index: 2;

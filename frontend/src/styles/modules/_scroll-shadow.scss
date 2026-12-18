@@ -1,8 +1,8 @@
 .scroll-shadow-wrapper {
     position: relative;
 
-    &:before,
-    &:after {
+    &::before,
+    &::after {
         content: '';
         position: absolute;
         display: block;
@@ -15,24 +15,24 @@
         transition: opacity 0.15s ease-in-out;
     }
 
-    &:before {
+    &::before {
         left: 0;
-        background: linear-gradient(270deg, rgba(38, 38, 38, 0) 0%, #262626 100%);
+        background: linear-gradient(270deg, rgb(38 38 38 / 0%) 0%, #262626 100%);
     }
 
-    &:after {
+    &::after {
         right: 0;
-        background: linear-gradient(90deg, rgba(38, 38, 38, 0) 0%, #262626 100%);
+        background: linear-gradient(90deg, rgb(38 38 38 / 0%) 0%, #262626 100%);
     }
 
     &.can-scroll-left {
-        &:before {
+        &::before {
             opacity: 1;
         }
     }
 
     &.can-scroll-right {
-        &:after {
+        &::after {
             opacity: 1;
         }
     }

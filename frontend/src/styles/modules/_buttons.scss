@@ -50,7 +50,8 @@
         color: $white;
     }
 
-    &.disabled, &[disabled] {
+    &.disabled,
+    &[disabled] {
         background-color: $color-green-dark;
         border: 1px solid $color-green-dark;
         color: $black;
@@ -70,7 +71,8 @@
         color: $color-gray-lightest;
     }
 
-    &.disabled, &[disabled] {
+    &.disabled,
+    &[disabled] {
         background-color: $color-gray-darker;
         border: 1px solid $color-gray-darker;
         color: $color-gray-7;
