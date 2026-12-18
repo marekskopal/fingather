@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bb0ca2a5abd26be17369aaa7287cae4b",
+    "content-hash": "70902c5b21955e0c256aa4229ec4b025",
     "packages": [
         {
             "name": "brick/math",
@@ -1807,16 +1807,16 @@
         },
         {
             "name": "marekskopal/twelvedata",
-            "version": "v1.0.3",
+            "version": "v2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/marekskopal/twelvedata.git",
-                "reference": "b4913be55897637e4377de3796dcda7ec240dd7c"
+                "reference": "60139197245b062b2cd37cddf281ad02d35c1499"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/marekskopal/twelvedata/zipball/b4913be55897637e4377de3796dcda7ec240dd7c",
-                "reference": "b4913be55897637e4377de3796dcda7ec240dd7c",
+                "url": "https://api.github.com/repos/marekskopal/twelvedata/zipball/60139197245b062b2cd37cddf281ad02d35c1499",
+                "reference": "60139197245b062b2cd37cddf281ad02d35c1499",
                 "shasum": ""
             },
             "require": {
@@ -1874,8 +1874,8 @@
                 "issues": "https://github.com/marekskopal/twelvedata/issues",
                 "source": "https://github.com/marekskopal/twelvedata"
             },
-            "time": "2026-12-07T21:03:13+00:00",
-            "published-time": "2026-12-07T21:03:31+00:00"
+            "time": "2026-12-07T20:56:10+00:00",
+            "published-time": "2026-12-07T21:03:45+00:00"
         },
         {
             "name": "markbaker/complex",
