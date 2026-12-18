@@ -29,6 +29,7 @@ use FinGather\Tests\Fixtures\Model\Entity\UserFixture;
 use FinGather\Utils\DateTimeUtils;
 use Nette\Caching\Storage;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\UsesClass;
 use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
@@ -96,6 +97,7 @@ final class AssetDataProviderTest extends TestCase
 		self::assertNull($result);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testDeleteAssetDataCompletesWithoutError(): void
 	{
 		$this->assetDataProvider->deleteAssetData(
@@ -105,7 +107,6 @@ final class AssetDataProviderTest extends TestCase
 		);
 
 		// No exception means success
-		$this->expectNotToPerformAssertions();
 	}
 
 	private function makeAssetDataDto(): AssetDataDto

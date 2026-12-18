@@ -37,6 +37,7 @@ use FinGather\Tests\Fixtures\Model\Entity\UserFixture;
 use FinGather\Utils\DateTimeUtils;
 use Nette\Caching\Storage;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\UsesClass;
 use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
@@ -160,6 +161,7 @@ final class PortfolioDataProviderTest extends TestCase
 		self::assertSame($calculatedData, $result);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testDeletePortfolioDataCompletesWithoutError(): void
 	{
 		$this->portfolioDataProvider->deletePortfolioData(
@@ -167,8 +169,6 @@ final class PortfolioDataProviderTest extends TestCase
 			PortfolioFixture::getPortfolio(),
 			new DateTimeImmutable(),
 		);
-
-		$this->expectNotToPerformAssertions();
 	}
 
 	private function makeCalculatedDataDto(Decimal $value): CalculatedDataDto

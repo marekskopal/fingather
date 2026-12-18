@@ -13,6 +13,7 @@ use MarekSkopal\OpenFigi\Dto\MappingJob;
 use MarekSkopal\OpenFigi\Dto\MappingJobResult;
 use MarekSkopal\OpenFigi\OpenFigi;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\UsesClass;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
@@ -73,10 +74,9 @@ final class TickerIsinUpdaterTest extends TestCase
 		$this->makeUpdater($openFigi)->updateTickerIsins([]);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testUpdateSkipsWhenMappingResultDataIsNull(): void
 	{
-		self::expectNotToPerformAssertions();
-
 		$mappingResult = new MappingJobResult(data: null, warning: 'No data');
 
 		$openFigi = self::createStub(OpenFigi::class);
@@ -87,10 +87,9 @@ final class TickerIsinUpdaterTest extends TestCase
 		$this->makeUpdater($openFigi)->updateTickerIsins(['US0000000000']);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testUpdateSkipsWhenFigiResultExchCodeIsNull(): void
 	{
-		self::expectNotToPerformAssertions();
-
 		$figiResult = $this->makeFigiResult(ticker: 'AAPL', exchCode: null);
 		$mappingResult = new MappingJobResult(data: [$figiResult], warning: null);
 
@@ -102,10 +101,9 @@ final class TickerIsinUpdaterTest extends TestCase
 		$this->makeUpdater($openFigi)->updateTickerIsins(['US0378331005']);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testUpdateSkipsWhenFigiResultTickerIsNull(): void
 	{
-		self::expectNotToPerformAssertions();
-
 		$figiResult = $this->makeFigiResult(ticker: null, exchCode: 'US');
 		$mappingResult = new MappingJobResult(data: [$figiResult], warning: null);
 

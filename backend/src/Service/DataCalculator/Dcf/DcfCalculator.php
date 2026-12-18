@@ -72,7 +72,7 @@ final readonly class DcfCalculator implements DcfCalculatorInterface
 	 * AlphaSpread-style: diff as a fraction of current market price.
 	 * Positive → overvalued by that %; negative → undervalued.
 	 *
-	 * @return array{0: ?float, 1: ?DcfValuationStatusEnum}
+	 * @return list{?float, ?DcfValuationStatusEnum}
 	 */
 	private function classifyValuation(?Decimal $currentPrice, float $intrinsicPerShare): array
 	{

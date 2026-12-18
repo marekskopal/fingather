@@ -29,6 +29,7 @@ use FinGather\Tests\Fixtures\Model\Entity\UserFixture;
 use FinGather\Utils\DateTimeUtils;
 use Nette\Caching\Storage;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\UsesClass;
 use PHPUnit\Framework\TestCase;
 
@@ -132,6 +133,7 @@ final class BenchmarkDataProviderTest extends TestCase
 		self::assertEquals(new Decimal('5'), $result->units);
 	}
 
+	#[DoesNotPerformAssertions]
 	public function testDeleteBenchmarkDataInvokesCacheClean(): void
 	{
 		// Use the same provider — calling deleteBenchmarkData should not throw and exercises the
@@ -142,7 +144,6 @@ final class BenchmarkDataProviderTest extends TestCase
 		);
 
 		$provider->deleteBenchmarkData($this->user, $this->portfolio);
-		$this->expectNotToPerformAssertions();
 	}
 
 	private function makeProvider(
