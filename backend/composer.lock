@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0c57a0ea246ed40a4609bd9034170cae",
+    "content-hash": "bb0ca2a5abd26be17369aaa7287cae4b",
     "packages": [
         {
             "name": "brick/math",
@@ -146,28 +146,28 @@
         },
         {
             "name": "contributte/redis",
-            "version": "v0.6.2",
+            "version": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/contributte/redis.git",
-                "reference": "f8e2f329a8b21171532593fbd7f1415368c2a6bd"
+                "reference": "f51d2bc4d8699ba13c269510b2cdb5b417fcd7dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/contributte/redis/zipball/f8e2f329a8b21171532593fbd7f1415368c2a6bd",
-                "reference": "f8e2f329a8b21171532593fbd7f1415368c2a6bd",
+                "url": "https://api.github.com/repos/contributte/redis/zipball/f51d2bc4d8699ba13c269510b2cdb5b417fcd7dc",
+                "reference": "f51d2bc4d8699ba13c269510b2cdb5b417fcd7dc",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "nette/di": "^3.2.4",
                 "php": ">=8.2",
-                "predis/predis": "^2.3.0"
+                "predis/predis": "^2.3.0 || ^3.0"
             },
             "require-dev": {
-                "contributte/phpstan": "^0.3.0",
-                "contributte/qa": "^0.4.0",
-                "contributte/tester": "^0.4.0",
+                "contributte/phpstan": "~0.3.0",
+                "contributte/qa": "~0.4.0",
+                "contributte/tester": "~0.4.0",
                 "mockery/mockery": "^1.5.1",
                 "nette/caching": "^3.1.3",
                 "nette/http": "^3.0.1",
@@ -177,6 +177,7 @@
                 "ext-igbinary": "For Igbinary serialization",
                 "ext-snappy": "For Snappy serialization"
             },
+            "default-branch": true,
             "type": "library",
             "extra": {
                 "branch-alias": {
@@ -208,7 +209,7 @@
             ],
             "support": {
                 "issues": "https://github.com/contributte/redis/issues",
-                "source": "https://github.com/contributte/redis/tree/v0.6.2"
+                "source": "https://github.com/contributte/redis/tree/master"
             },
             "funding": [
                 {
@@ -220,8 +221,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-11-10T08:45:45+00:00",
-            "published-time": "2025-11-24T20:12:24+00:00"
+            "time": "2026-12-11T10:01:34+00:00",
+            "published-time": "2026-12-11T10:01:39+00:00"
         },
         {
             "name": "doctrine/deprecations",
@@ -2163,16 +2164,16 @@
         },
         {
             "name": "nette/di",
-            "version": "v3.2.8",
+            "version": "v3.2.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/di.git",
-                "reference": "1cfb1c167930957d8dffde5e617e8173a6da5e2d"
+                "reference": "9421d5d77af9fbe9a8ba39f5edc3f0d14f1ee71c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/di/zipball/1cfb1c167930957d8dffde5e617e8173a6da5e2d",
-                "reference": "1cfb1c167930957d8dffde5e617e8173a6da5e2d",
+                "url": "https://api.github.com/repos/nette/di/zipball/9421d5d77af9fbe9a8ba39f5edc3f0d14f1ee71c",
+                "reference": "9421d5d77af9fbe9a8ba39f5edc3f0d14f1ee71c",
                 "shasum": ""
             },
             "require": {
@@ -2233,10 +2234,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/di/issues",
-                "source": "https://github.com/nette/di/tree/v3.2.8"
+                "source": "https://github.com/nette/di/tree/v3.2.9"
             },
-            "time": "2026-10-26T00:44:01+00:00",
-            "published-time": "2026-10-26T15:49:50+00:00"
+            "time": "2026-11-06T02:57:30+00:00",
+            "published-time": "2026-12-03T04:37:47+00:00"
         },
         {
             "name": "nette/neon",
@@ -2313,16 +2314,16 @@
         },
         {
             "name": "nette/php-generator",
-            "version": "v4.2.4",
+            "version": "v4.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/php-generator.git",
-                "reference": "19818e4924f9620d016b874e5b7518e78dbb3b24"
+                "reference": "b12e0c7a10124c8695dc5bb5d5714403df62567b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/php-generator/zipball/19818e4924f9620d016b874e5b7518e78dbb3b24",
-                "reference": "19818e4924f9620d016b874e5b7518e78dbb3b24",
+                "url": "https://api.github.com/repos/nette/php-generator/zipball/b12e0c7a10124c8695dc5bb5d5714403df62567b",
+                "reference": "b12e0c7a10124c8695dc5bb5d5714403df62567b",
                 "shasum": ""
             },
             "require": {
@@ -2378,10 +2379,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/php-generator/issues",
-                "source": "https://github.com/nette/php-generator/tree/v4.2.4"
+                "source": "https://github.com/nette/php-generator/tree/v4.2.5"
             },
-            "time": "2026-10-26T22:16:39+00:00",
-            "published-time": "2026-10-26T22:17:59+00:00"
+            "time": "2026-12-16T17:34:06+00:00",
+            "published-time": "2026-12-16T17:35:22+00:00"
         },
         {
             "name": "nette/robot-loader",
@@ -3731,26 +3732,27 @@
         },
         {
             "name": "predis/predis",
-            "version": "v2.4.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/predis/predis.git",
-                "reference": "07105e050622ed80bd60808367ced9e379f31530"
+                "reference": "3eb6e58b2719ce9d0fe1b91e426b992f4756d339"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/predis/predis/zipball/07105e050622ed80bd60808367ced9e379f31530",
-                "reference": "07105e050622ed80bd60808367ced9e379f31530",
+                "url": "https://api.github.com/repos/predis/predis/zipball/3eb6e58b2719ce9d0fe1b91e426b992f4756d339",
+                "reference": "3eb6e58b2719ce9d0fe1b91e426b992f4756d339",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.2 || ^8.0"
+                "php": "^7.2 || ^8.0",
+                "psr/http-message": "^1.1|^2.0"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.3",
                 "phpstan/phpstan": "^1.9",
                 "phpunit/phpcov": "^6.0 || ^8.0",
-                "phpunit/phpunit": "^8.0 || ^9.4"
+                "phpunit/phpunit": "^8.0 || ^9.6"
             },
             "suggest": {
                 "ext-relay": "Faster connection with in-memory caching (>=0.6.2)"
@@ -3781,7 +3783,7 @@
             ],
             "support": {
                 "issues": "https://github.com/predis/predis/issues",
-                "source": "https://github.com/predis/predis/tree/v2.4.1"
+                "source": "https://github.com/predis/predis/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -3789,8 +3791,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-11-12T18:00:11+00:00",
-            "published-time": "2025-11-12T18:01:06+00:00"
+            "time": "2026-12-14T01:38:08+00:00",
+            "published-time": "2026-12-14T01:38:48+00:00"
         },
         {
             "name": "psr/clock",
@@ -9292,7 +9294,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "contributte/redis": 20
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
