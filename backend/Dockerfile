@@ -1,6 +1,6 @@
 FROM composer:2.11.4 AS composer
 FROM mlocati/php-extension-installer:2.13.4 AS php-extension-installer
-FROM dunglas/frankenphp:1.14.2-php8.5.14-alpine AS php
+FROM dunglas/frankenphp:1.14.3-php8.5.14-alpine AS php
 
 COPY --from=php-extension-installer /usr/bin/install-php-extensions /usr/local/bin/
 
