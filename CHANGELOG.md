@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.18.5] - 2026-12-25
+### Changed
+- The backend image runs on FrankenPHP 1.14.3. Requires rebuilding the backend image.
+- Upgraded marekskopal/router to 2. Conflicting or invalid routes now fail when the router is built instead of when a request is dispatched.
+- Upgraded Composer/pnpm dependencies and Docker images, including Angular 22.3.4, Angular Material 22.3.5, predis 3.8.2, phpseclib 4.0.5 and Buggregator 2.23.0.
+
 ## [1.18.4] - 2026-12-18
 ### Changed
 - The backend image runs on PHP 8.5.14 (FrankenPHP 1.14.2). Requires rebuilding the backend image.
