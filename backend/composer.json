@@ -32,7 +32,7 @@
         "marekskopal/orm": "^2.0.2",
         "marekskopal/orm-decimal": "^1.2",
         "marekskopal/orm-migrations": "^2.0",
-        "marekskopal/router": "^1.1",
+        "marekskopal/router": "^2.0",
         "marekskopal/trading212": "^1.0",
         "marekskopal/twelvedata": "^2.0",
         "mcp/sdk": "^0.10.0",
