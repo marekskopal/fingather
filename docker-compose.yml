@@ -169,14 +169,14 @@ services:
             - redis_volume:/data
 
     adminer:
-        image: adminer:6.3.2
+        image: adminer:6.3.4
         restart: unless-stopped
         networks:
             - frontend
             - backend
 
     buggregator:
-        image: butschster/buggregator:2.23.0
+        image: butschster/buggregator:2.23.1
         ports:
             - 127.0.0.1:8000:8000
             - 127.0.0.1:1025:1025
