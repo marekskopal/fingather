@@ -48,14 +48,14 @@ importers:
         specifier: ^2.11.8
         version: 2.11.8
       apexcharts:
-        specifier: ^8.10.1
-        version: 8.10.1
+        specifier: ^8.10.2
+        version: 8.10.2
       bootstrap:
         specifier: ^5.3.9
         version: 5.3.9(@popperjs/core@2.11.8)
       ng-apexcharts:
         specifier: ^3.2.0
-        version: 3.2.0(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(apexcharts@8.10.1)(rxjs@7.8.2)
+        version: 3.2.0(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(apexcharts@8.10.2)(rxjs@7.8.2)
       ngx-file-drop:
         specifier: ^16.0.0
         version: 16.0.0(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))
@@ -2162,8 +2162,8 @@ packages:
   apex-commons@0.11.0:
     resolution: {integrity: sha512-r0t1hq4eNzjqRHlf0qG9jiwhd3g/68A9QvgVyjres4oif72NWA1pcvFizpx7gjc/SPECALq0KkL5f12ODIDBPA==}
 
-  apexcharts@8.10.1:
-    resolution: {integrity: sha512-PBhm6fs9pyc2M27EV0dJ8LkHPUQVgQ7IyKEWuEABEnSV9r53tfQapynLsme3kRy11kY3/FeoOGWEZyV0br886w==}
+  apexcharts@8.10.2:
+    resolution: {integrity: sha512-Nd4mKvbdZaTG7l6+vNKQT2MbC3vw9mxqDmBfaUAlm2fvafT+lmfU3jW1T4viWO3wXESjPBrU7UWG/m9vjT4udw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
 
   argparse@3.0.4:
@@ -5591,7 +5591,7 @@ snapshots:
 
   apex-commons@0.11.0: {}
 
-  apexcharts@8.10.1:
+  apexcharts@8.10.2:
     dependencies:
       apex-commons: 0.11.0
 
@@ -6394,11 +6394,11 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  ng-apexcharts@3.2.0(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(apexcharts@8.10.1)(rxjs@7.8.2):
+  ng-apexcharts@3.2.0(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(apexcharts@8.10.2)(rxjs@7.8.2):
     dependencies:
       '@angular/common': 22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2)
       '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
-      apexcharts: 8.10.1
+      apexcharts: 8.10.2
       rxjs: 7.8.2
       tslib: 2.9.1
 
